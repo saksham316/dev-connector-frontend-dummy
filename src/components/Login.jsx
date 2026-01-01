@@ -1,6 +1,7 @@
 import axios from "axios";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+console.log("VITE_APP_URL =", import.meta.env.VITE_APP_URL);
 
 const Login = () => {
   const navigate = useNavigate();
